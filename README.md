@@ -2,7 +2,7 @@
 
 My name is Sienna, and I am an engineer. I specialize in distributed systems and machine learning; my core engineering discipline is systems engineering.
 
-I am from California, and I live with my non-binary partner in the European Union. I have been drumming since 2001, I play piano, my partner & I have 2 black cats, and I have a full neck tattoo consisting of a bumblebee, honeycomb, and sunflowers. I have been a professional athlete, been to Afghanistan during Operation Moshtarak as a US Marine, multi-year conference speaker, and a great many other things.
+I am from California, and I live with my non-binary partner in the European Union. I have been drumming since 2001, I play piano, my partner & I have 2 black cats, and I have a full neck tattoo consisting of a bumblebee, honeycomb, and sunflowers. I have been a professional athlete, been to Afghanistan during Operation Moshtarak as a US Marine, multi-year conference speaker, and a great many other things to many other people.
 
 Software & art are inseperable sides of the same coin. Art is the world through an observer, and machines are not currently observers. However they are useful tools of execution, and there are limits. I currently prefer to use the GLM-5.3-Flash model, after having used Moonshot's Kimi 2.6->3.1 Pro models, and also Antropic's Claude. I think there is an upper limit to what most people should be able to have access to, but that limit is higher than you would think.
 
