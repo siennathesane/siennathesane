@@ -18,13 +18,22 @@ As of 1 January 2027, here is my following support policy:
 
 ## Long Term Support
 
-Long Term Support means I am actively maintaining and using these projects in production. They are trusted in current production for whatever I'm working on it. Production means operationally required for financial gain. I use these projects in my business and for my own projects.
+Long Term Support means I am actively maintaining and using these projects in production. They are trusted in current production for whatever I'm working on it. Production means operationally required for financial gain. I use these projects in my business and for my own projects. Not all LTS products are guaranteed to be stable at all times.
 
 For projects marked as an LTS project, it will be actively supported until 2030, with LTS support renewal decisions in 2029.
 
 Archived projects are no longer maintained.
 
-Any project not marked for LTS or archive is open to pull requests as I am not actively working on it and don't have an interest in it's direction but I'm happy to be the core distributor.
+Any project not marked for LTS or archive is open to pull requests as I am not actively working on it and may or may not have an interest in it's direction but I'm happy to be the core distributor.
+
+## Stability
+
+Projects are as follows:
+
+* Stable. This project is more or less done and there's nothing else I really intend to add. Maintainance PRs are appreciated to ensure the project continues.
+* Experimental. This project has not, and may never, stabilize. It might be a playground, or it might be on it's way to stability. Needs more experimentation.
+
+Projects not marked as Stable are Experimental by default.
 
 ## AI Policy
 
