@@ -1,6 +1,6 @@
 # Greetings
 
-My name is Sienna, and I am an engineer. I specialize in distributed systems and machine learning; my specialty is systems engineering.
+My name is Sienna, and I am an engineer. I specialize in distributed systems and machine learning; my core engineering discipline is systems engineering.
 
 I am from California, and I live with my non-binary partner in the European Union. I have been drumming since 2001, I play piano, my partner & I have 2 black cats, and I have a full neck tattoo consisting of a bumblebee, honeycomb, and sunflowers. I have been a professional athlete, been to Afghanistan during Operation Moshtarak as a US Marine, multi-year conference speaker, and a great many other things.
 
